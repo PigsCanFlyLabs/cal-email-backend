@@ -1,2 +1,0 @@
-# cal-sync-magic
-calendar
